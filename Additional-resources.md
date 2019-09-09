@@ -19,9 +19,15 @@ This list is non-exhaustive, and based on the experience of a small group of peo
 * [DIME Analytics' Intro to Stata Training](https://github.com/worldbank/DIME-MSIE-Workshop/tree/master/Material/Labs/Stata-Track-1)
 * [DIME Analytics' Intermediate Stata Training](https://github.com/worldbank/DIME-MSIE-Workshop/tree/master/Material/Labs/Stata-Track-2)
 * [DIME Analytics' Intro to R for Advanced Stata Users Training](https://github.com/worldbank/dime-r-training)
+* [`iefieldkit`](https://github.com/worldbank/iefieldkit)
+* [`ietoolkit`](https://github.com/worldbank/ietoolkit)
+* [Stata Visual Library](https://worldbank.github.io/Stata-IE-Visual-Library/)
+* [DIME Analytics' Into to LaTeX](https://github.com/worldbank/DIME-LaTeX-Templates)
+* [IPA's Stata Training](https://github.com/PovertyAction/IPA-Stata-Trainings)
 
 ## Management
 
 ## Documentation
 
 ## Code review
+* [DIME Analytics' Code Review Form](https://github.com/worldbank/DIME-Resources/blob/master/Code%20review%20template%20form.xlsx?raw=true)
