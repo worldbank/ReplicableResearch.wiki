@@ -1,6 +1,8 @@
 # Overview
 
-We contacted researchers in development departments across universities, think tanks and multilateral organizations. Below are a summary table of the target population and the list of institutions targetted.
+We contacted researchers in top development departments across universities, think tanks and multilateral organizations. The departments were selected based on [RePEc's ranking](https://ideas.repec.org/top/top.dev.html) for Development Economics, and include the first 15 departments listed (excluding NBER).
+
+Below are a summary table of the target population and the list of institutions targetted.
 
 # Target population and response rate
 
