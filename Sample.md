@@ -9,9 +9,9 @@ Below are a summary table of the target population and the list of institutions 
 | Category | N  | Response rate |
 |----------|----|---------------|
 | Professors/Institutions other than the World Bank |	676 | 9% |
-| WB - DECRG |	65 |	26% |
+| WB - DECRG |	65 |	27% |
 | WB - DIME PIs |	21	| 71% |
-| WB - DIME RAs |	40 |	60% |
+| WB - DIME RAs |	40 |	62% |
 | Total |	802	| 15% |
 
 # Institutions
