@@ -1,9 +1,15 @@
-# Version control
+# Overview
 
-# Automation
+Below are links to resources that can be useful for researchers and research teams that are trying to adopt different practices in their workflow.
 
-# Management
+# Useful resources
 
-# Documentation
+## Version control
 
-# Code review
+## Automation
+
+## Management
+
+## Documentation
+
+## Code review
