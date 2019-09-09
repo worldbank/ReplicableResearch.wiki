@@ -6,9 +6,14 @@ This list is non-exhaustive, and based on the experience of a small group of peo
 
 # Useful resources
 
+## Overarching 
+* [DIME Wiki]
+* [DIME Analytics resource guide]
+
 ## Version control
 
 ## Automation
+* [The Plain Person's Guide to Plain Text Social Science, by Kieran Healy]
 
 ## Management
 
