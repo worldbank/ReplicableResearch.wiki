@@ -11,8 +11,8 @@ Below are a summary table of the target population and the list of institutions 
 | Professors/Institutions other than the World Bank |	676 | 9% |
 | WB - DECRG |	65 |	27% |
 | WB - DIME PIs |	21	| 71% |
-| WB - DIME RAs |	40 |	62% |
-| Total |	802	| 15% |
+| WB - DIME RAs |	40 |	63% |
+| Total |	802	| 13% |
 
 # Institutions
 
