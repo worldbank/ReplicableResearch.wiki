@@ -37,4 +37,5 @@ This list is non-exhaustive, and based on the experience of a small group of peo
 * [J-PAL's Guidelines for Data Publication](https://www.povertyactionlab.org/sites/default/files/documents/JPAL%20Data%20Publication%20Guidelines.pdf)
 
 ## Code review
-* [DIME Analytics' Code Review Form](https://github.com/worldbank/DIME-Resources/blob/master/Code%20review%20template%20form.xlsx?raw=true)
+* [DIME Analytics' Peer Code Review Form](https://github.com/worldbank/DIME-Resources/blob/master/Code%20review%20template%20form.xlsx?raw=true)
+* [DIME Analytics' Pre-Publication Code Review Checklist](https://github.com/worldbank/dimeanalytics/raw/master/non-mkdocs%20resources/DIME%20Analytics%20Code%20Review%20Checklist.pdf)
